@@ -25,4 +25,5 @@ JaveOOP02 프로젝트의 예시, EX01~04중 주의해야 할 점 :
 
 04의 내용 : 상위클래스의 속성이 private로 캡슐화 될 경우, 하위 클래스에서는 캡슐화된 속성에 접근할 수 없다. 왜? private는 '같은 클래스 내'에서만 쓰일 수 있어서. 예제에서는 color속성을 캡슐화했기 때문에, 밑 Sedan클래스에서 color를 setter로 세팅할 수 없음(speed만 setSpeed를 사용 가능)    
 
-
+IAMain2의 내용 : 슈퍼클래스 필드 속성이 private로 캡슐화 되어있는 경우, 캡슐화된 속성은 상속을 받을 수 없는게 맞다.
+하지만, 슈퍼클래스(예제의 Product 클래스)에 있는 기타 내용들(Getter and Setter, Overloaded method)은 상속이 가능하므로, 본 예제에서는 상속받은 Product의 Setter를 통해 캡슐화 되어있는 슈퍼클래스의 속성에 접근이 가능하다는 뜻.
