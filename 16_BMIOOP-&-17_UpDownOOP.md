@@ -27,7 +27,7 @@ Guest 속성 내에는, BMI를 구하고 판정하는데 필요한 모든 속성
 1. 결과 도출에 관여하는 모든 객체(Player, Enemy, Judge)의 클래스를 생성.
 2. Judge의 플레이 시작 메서드 play로 게임 시작
 3. enemy의 뽑은 숫자를 알려면 심판에게 Enemy e의 정보가 필요하므로, public void play(Enemy e) { 의 형태로 정보를 받도록 만들어줌. Main에도 e를 받도록 해줄것
-4. 이제 enemy의 차례. Enemy의 행동이므로, Enemy 클래스 안에 랜덤 번호 뽑는 메서드 만들기 
+4. 이제 enemy의 차례. Enemy의 행동이므로, Enemy 클래스 안에 랜덤 번호 뽑는 메서드 만들기         
 @@@@@@@@Extends 예약어 활용@@@@@@@@@@@@
 5. 심판이 이제 enemy의 뽑은 정보를 보고 파악. comNum 이라는 애.
 6. updown게임 끝날때까지 반복해야하니 while문으로 반복문 써줌.
