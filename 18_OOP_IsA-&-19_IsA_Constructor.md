@@ -53,7 +53,7 @@ public class Bus extends Car{
 	
 	@Override
 	void info() {
-		super.info();
-		System.out.println(route);
+		super.info();                       //<-info는 변할 필요가 없으므로, Bus의 추가적인 정보인 route만 아래 추가해주면 됨.
+		System.out.println(route);                
 	}
 ```
