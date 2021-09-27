@@ -29,3 +29,31 @@ IAMain2의 내용 : 슈퍼클래스 필드 속성이 private로 캡슐화 되어
 하지만, 슈퍼클래스(예제의 Product 클래스)에 있는 기타 내용들(Getter and Setter, Overloaded method)은 상속이 가능하므로, 본 예제에서는 상속받은 Product의 Setter를 통해 캡슐화 되어있는 슈퍼클래스의 속성에 접근이 가능하다는 뜻.
 
 05의 내용 : Protected? -> private보다 약하게, 상속관계가 있으면 접근을 허용하는 것.
+
+***
+***
+
+# 19. 상속 + 오버로딩 생성자
+객체 생성 시, getter and setter를 사용하는게 아닌 생성할때 값을 넣는(오버로딩 생성자) 방식을 사용하고 싶다면, source탭의 Generate Constructor from Superclass(상위 클래스로부터 오버로딩 생성자 만들기) 기능을 이용할 것.
+
+프로젝트 19의 Car,SportCar,Taxi,Bus의 예시. 아래의 설명 참조할 것. : 
+```Javascript
+public class Bus extends Car{
+	int route;
+	
+	public Bus() {
+		// TODO Auto-generated constructor stub
+	}
+
+	public Bus(String model, String num, int route) {    //<-이런 식으로 상위클래스 오버로딩 생성자 만들기+Bus의 새 속성 route 추가
+		super(model, num);                           //<-상속받은 부모의 변수 중, 오버로딩 생성자(Parameter있는거)의 속성을 가져옴.
+		this.route = route;
+		// TODO Auto-generated constructor stub
+	}
+	
+	@Override
+	void info() {
+		super.info();
+		System.out.println(route);
+	}
+```
