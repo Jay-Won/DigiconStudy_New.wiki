@@ -27,3 +27,5 @@ JaveOOP02 프로젝트의 예시, EX01~04중 주의해야 할 점 :
 
 IAMain2의 내용 : 슈퍼클래스 필드 속성이 private로 캡슐화 되어있는 경우, 캡슐화된 속성은 상속을 받을 수 없는게 맞다.
 하지만, 슈퍼클래스(예제의 Product 클래스)에 있는 기타 내용들(Getter and Setter, Overloaded method)은 상속이 가능하므로, 본 예제에서는 상속받은 Product의 Setter를 통해 캡슐화 되어있는 슈퍼클래스의 속성에 접근이 가능하다는 뜻.
+
+05의 내용 : Protected? -> private보다 약하게, 상속관계가 있으면 접근을 허용하는 것.
