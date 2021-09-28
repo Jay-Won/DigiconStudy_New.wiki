@@ -1,3 +1,4 @@
+```Javascript
 Espresso2 espresso = new Espresso2();
 		Cafelatte2 cafelatte = new Cafelatte2();
 		Vanilalatte2 vanilalatte = new Vanilalatte2();
@@ -45,3 +46,5 @@ Espresso2 espresso = new Espresso2();
 				System.out.println("메뉴판에 없네요");
 			}break;
 		}
+
+```
